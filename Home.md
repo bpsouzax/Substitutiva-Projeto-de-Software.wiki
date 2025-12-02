@@ -20,7 +20,7 @@ Aqui você encontrará todos os modelos UML, documentação e instruções neces
 
 ---
 
-## 📝 Sobre o Projeto
+## Sobre o Projeto
 
 O objetivo deste trabalho é desenvolver:
 
