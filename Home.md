@@ -9,7 +9,7 @@ Aqui você encontrará todos os modelos UML, documentação e instruções neces
 
 ---
 
-## 📚 Conteúdo da Wiki
+## Conteúdo da Wiki
 
 - [01 - Diagrama de Classes de Domínio](./01---Diagrama-de-Classes-de-Domínio)
 - [02 - Modelo de Interação – Diagrama de Sequência](./02---Modelo-de-Interação-–-Diagrama-de-Sequência)
@@ -39,7 +39,7 @@ O objetivo deste trabalho é desenvolver:
 
 ---
 
-## 🔗 Repositório do Código
+## Repositório do Código
 
 (Insira aqui o link do seu repositório GitHub)
 
